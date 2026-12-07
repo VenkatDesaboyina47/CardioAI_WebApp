@@ -1,0 +1,8 @@
+
+services:
+  cardioai:
+    build: .
+    container_name: cardioai_webapp
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
